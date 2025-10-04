@@ -33,7 +33,7 @@ public final class DialogAuth extends JavaPlugin implements Listener {
         this.configManager = new ConfigManager(this);
         this.dataManager = new DataManager(this, configManager);
 
-        new CommandImpl(this, dataManager).register();
+        new CommandImpl(this, configManager, dataManager).register();
 
         this.dialogManager = new DialogManager(dataManager, configManager);
 

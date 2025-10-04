@@ -74,7 +74,6 @@ public class DialogManager {
                                 }
 
                                 viewer.sendMessage(Formatter.format(section.getString("success")));
-                                viewer.closeDialog();
                             } else {
                                 viewer.kick(Formatter.format(section.getString("failure")));
                             }
