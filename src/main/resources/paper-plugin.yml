@@ -1,0 +1,8 @@
+name: DialogAuth
+version: '1.0'
+main: plugin.ap.dialogAuth.init.DialogAuth
+api-version: '1.21'
+load: STARTUP
+authors: [ Mangarin7z(PlayGem) ]
+description: Плагин на авторизацию
+loader: plugin.ap.dialogAuth.init.LibraryLoader

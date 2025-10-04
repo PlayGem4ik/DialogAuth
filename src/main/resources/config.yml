@@ -1,0 +1,17 @@
+database:
+  file: "database.s3db"
+password:
+  width: 200
+  height: 20
+  max-lines: 1
+  max-length: 15
+messages:
+  success: "<green>Успешно!"
+  failure: "<red>Неверный пароль..."
+  password-input: "Введите пароль"
+  reg-title: "<#54ffb5>Регистрация"
+  auth-title: "<#54ffb5>Авторизация"
+  reg-button: "<#54ffb5>Регистрация"
+  auth-button: "<#54ffb5>Авторизация"
+  reg-tooltip: "<#54ffb5>▶ Нажмите, чтобы зарегистрироваться..."
+  auth-tooltip: "<#54ffb5>▶ Нажмите, чтобы войти..."
